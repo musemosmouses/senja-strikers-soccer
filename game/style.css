@@ -1,0 +1,44 @@
+/* Senja Strikers — page chrome around the canvas. The game itself is
+   drawn on the canvas; this only centres it and sets the night mood. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #101820;
+  color: #f4f6f0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#stage {
+  padding: 18px;
+  text-align: center;
+}
+
+#game {
+  display: block;
+  width: min(960px, 96vw);
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+  background: #1d2733;
+  cursor: crosshair;
+}
+
+#fallback {
+  display: none;
+  margin-top: 12px;
+  font-size: 14px;
+  color: #c8d2dc;
+}
